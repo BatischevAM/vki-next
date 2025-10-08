@@ -7,11 +7,13 @@ import StudentInterface from '@/types/StudentInterface';
 const Students = (): React.ReactElement => {
   const { students } = useStudents();
 
+  debugger
+
   return (
     <div className={styles.students}>
       {students.map((student: StudentInterface) => (
         <h2 key={student.id}>
-          {student.name}
+          {student.first_name}-{student.last_name}
         </h2>
       ))}
     </div>
