@@ -17,6 +17,9 @@ const Menu = (): React.ReactElement => {
       <div className={pathname === '/students' ? styles.linkActive : ''}>
         <Link href="/students">Студенты</Link>
       </div>
+      <div className={pathname === '/students/addStudent' ? styles.linkActive : ''}>
+        <Link href="/students/addStudent">добавить Студенты</Link>
+      </div>
     </nav>
   );
 };
